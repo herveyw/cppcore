@@ -1,0 +1,17 @@
+version: "1.0.0"
+description: C++ helpers
+license: BSD-3-Clause
+maintainers:
+  - "Hervey Wilson"
+dependencies:
+  idf: ">=6.1"
+# Keep the host build, tests and tooling out of a packed component
+files:
+  exclude:
+    - "build/**/*"
+    - "test/**/*"
+    - "scripts/**/*"
+    - "coverage.sh"
+    - ".travis.yml"
+    - "package.json"
+    - "README.rst"
