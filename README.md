@@ -112,4 +112,4 @@ already have, pass `-DCMAKE_SCRIPTS_DIR=<dir>`.
 
 ## License
 
-BSD 3-Clause. See [LICENSE.md](LICENSE.md).
+Versions up to v1.0.0 were released under the BSD-3-Clause licence. From v1.1.0 onward this project is licensed under GPL-3.0-or-later. Commercial licensing is available on request. See [LICENSE.md](LICENSE.md).

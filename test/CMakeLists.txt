@@ -1,7 +1,12 @@
 #
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 Hervey Wilson
+#
+
+#
 # Host tests for cppcore. Built from the top-level CMakeLists.txt when BUILD_TESTS is ON.
 #
-project(test_cppcore VERSION 1.0.0)
+project(test_cppcore VERSION 1.1.0)
 
 # Reconfigure final output directory
 set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/Binaries/test)

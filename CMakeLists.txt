@@ -1,6 +1,6 @@
 #
-# Copyright (c) 2026, Hervey Wilson. All rights reserved. Licensed under the BSD 3-Clause license. See LICENSE.md in the
-# project root for full license information.
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 Hervey Wilson
 #
 
 if(ESP_PLATFORM)
@@ -15,7 +15,7 @@ endif()
 
 cmake_minimum_required(VERSION 4.4.5)
 cmake_policy(SET CMP0135 NEW)
-project(cppcore VERSION 1.0.0)
+project(cppcore VERSION 1.1.0)
 
 # Configure shared CMake scripts
 list(PREPEND CMAKE_MODULE_PATH ${PROJECT_SOURCE_DIR}/cmake)
